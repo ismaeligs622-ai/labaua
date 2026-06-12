@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio Web IA - Landing de Captación y Educación</title>
+    <meta name="description" content="Aprende a escalar prototipos de Google Sites y construir sistemas digitales dinámicos, automatizados y profesionales.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+  <script src="./assets/index-b3b03dac.js"></script>
+  <link rel="stylesheet" href="./assets/index-0b369eaf.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-flask-vial"></i>
+                <span id="header-brand-name">Laboratorio Web IA</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#info">Información</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 id="hero-title" class="title-dynamic">Laboratorio Web IA</h1>
+                <p id="hero-description" class="desc-dynamic">Aprende a escalar prototipos de Google Sites y construir sistemas digitales dinámicos, automatizados y profesionales.</p>
+                <div class="hero-btns">
+                    <a href="#contacto" class="btn-cta">Iniciar Solicitud</a>
+                    <a href="#info" class="btn-sec">Saber Más</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Information & Business Data Section -->
+        <section id="info" class="info-section">
+            <div class="container">
+                <h2 class="section-title">Información del Laboratorio</h2>
+                <div class="info-grid">
+                    <!-- Cards will be populated by JS from datos.json -->
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                        <h3>Ubicación</h3>
+                        <p id="info-address">Santa Cruz de Tenerife</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>Emails de Contacto</h3>
+                        <p><strong>General:</strong> <span id="info-email">ismaeligs622@gmail.com</span></p>
+                        <p><strong>Soporte:</strong> <span id="info-support">ismaeligs622@gmail.com</span></p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                        <h3>Teléfono</h3>
+                        <p id="info-phone">+34 622 77 89 37</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                        <h3>Horarios</h3>
+                        <p id="info-hours">Lunes a Viernes de 09:00 a 18:00 hora canaria</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lead Capture Form Section -->
+        <section id="contacto" class="contact-section">
+            <div class="form-wrapper">
+                <h2 class="section-title">Formulario de Captación</h2>
+                <p class="section-subtitle">Envía tu solicitud al equipo técnico del laboratorio</p>
+                
+                <form id="contacto-form" novalidate>
+                    <!-- Success/Error Messages -->
+                    <div id="form-feedback" class="form-feedback hidden"></div>
+
+                    <div class="form-group">
+                        <label for="nombre-completo">Nombre completo *</label>
+                        <input type="text" id="nombre-completo" name="nombre-completo" required autocomplete="name" aria-invalid="false" aria-describedby="error-nombre" placeholder="Ingresa tu nombre y apellido">
+                        <span class="error-msg" id="error-nombre" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="correo-electronico">Correo electrónico *</label>
+                        <input type="email" id="correo-electronico" name="correo-electronico" required autocomplete="email" aria-invalid="false" aria-describedby="error-email" placeholder="tuemail@ejemplo.com">
+                        <span class="error-msg" id="error-email" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="tipo-solicitud">Tipo de solicitud *</label>
+                        <select id="tipo-solicitud" name="tipo-solicitud" required aria-invalid="false" aria-describedby="error-solicitud">
+                            <option value="">Selecciona una opción</option>
+                            <option value="Inscripción al Taller Completo">Inscripción al Taller Completo</option>
+                            <option value="Solicitar Información Académica">Solicitar Información Académica</option>
+                            <option value="Demo de Automatizaciones">Demo de Automatizaciones</option>
+                        </select>
+                        <span class="error-msg" id="error-solicitud" aria-live="polite"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" required rows="4" aria-invalid="false" aria-describedby="error-mensaje" placeholder="Describe los detalles de tu consulta..."></textarea>
+                        <span class="error-msg" id="error-mensaje" aria-live="polite"></span>
+                    </div>
+
+                    <!-- LOPD/RGPD Consent Checkbox -->
+                    <div class="form-checkbox">
+                        <label class="custom-checkbox-container">
+                            <input type="checkbox" id="lopd-consent" name="lopd-consent" required aria-invalid="false" aria-describedby="error-consent">
+                            <span class="checkmark"></span>
+                            <span class="checkbox-text">Acepto la <a href="#" class="link-inline">política de privacidad</a> y el procesamiento de mis datos para fines educativos. *</span>
+                        </label>
+                        <span class="error-msg" id="error-consent" aria-live="polite"></span>
+                    </div>
+
+                    <button type="submit" id="btn-submit" class="btn-submit-form">
+                        <span>Enviar Solicitud</span> <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 <span id="footer-brand">Laboratorio Web IA</span>. Todos los derechos reservados.</p>
+            <p class="lopd-footer-note">Cumplimiento estricto de LOPD / RGPD para el tratamiento de datos de alumnos.</p>
+        </div>
+    </footer>
+
+    <!-- JS Logic -->
+    <!-- Botpress Webchat Injection -->
+    <script src="https://cdn.botpress.cloud/webchat/v3.6/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2026/06/12/09/20260612095217-R4JMUNQB.js" defer></script>
+</body>
+</html>

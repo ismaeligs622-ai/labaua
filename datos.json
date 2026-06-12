@@ -1,0 +1,18 @@
+{
+  "nombre": "Laboratorio Web IA",
+  "asistente": "EGUA-CHATBOT",
+  "descripcion": "Un espacio práctico de aprendizaje orientado a construir una web sencilla con Google Sites y comprender cómo una página web puede convertirse en la puerta de entrada a un proceso digital completo y automatizado.",
+  "direccion": "Aula de Tecnologías Digitales Avanzadas, Edificio Tecnológico, Campus Educativo 2026",
+  "email": "contacto@laboratoriowebia.edu",
+  "telefono": "+34 900 123 456",
+  "soporte": "soporte@laboratoriowebia.edu",
+  "horario": "Lunes a Viernes de 09:00 a 14:00 y de 16:00 a 19:00",
+  "tipos_solicitud": [
+    "Dudas sobre Google Sites",
+    "Configuración de Formularios y Hojas de Cálculo",
+    "Integración y Lógica en Botpress",
+    "Automatización con n8n y Webhooks",
+    "Evaluación de Landing Page",
+    "Otros temas del taller"
+  ]
+}
